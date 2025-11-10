@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Talento Tech Oriente - Programa del MinTIC Colombia para formación en competencias digitales">
+    <title>Talento Tech Oriente - Programa MinTIC</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <nav class="nav-container">
+            <div class="logo-container">
+                <img src="https://via.placeholder.com/150x50/1e3a8a/ffffff?text=Talento+Tech" alt="Talento Tech Oriente Logo" class="logo">
+                <span class="logo-text">Talento Tech Oriente</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#bootcamps" class="nav-link">Bootcamps</a></li>
+                <li><a href="#informacion" class="nav-link">Información Académica</a></li>
+                <li><a href="#inscripcion" class="nav-link">Inscripción</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Hero/Banner -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Talento Tech Oriente</h1>
+            <p class="hero-subtitle">Formación gratuita en competencias digitales para la región oriente</p>
+            <a href="#inscripcion" class="btn btn-primary">Inscríbete Ahora</a>
+        </div>
+    </section>
+
+    <!-- Sección ¿Qué es Talento Tech Oriente? -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <h2 class="section-title">¿Qué es Talento Tech Oriente?</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">
+                        <strong>Talento Tech Oriente</strong> es el programa regional del <strong>Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC)</strong> 
+                        diseñado para fortalecer las competencias digitales en la región oriente de Colombia.
+                    </p>
+                    <p>
+                        Este programa ofrece <strong>formación gratuita</strong> en competencias digitales de alta demanda como programación, 
+                        inteligencia artificial, análisis de datos, blockchain, arquitectura en la nube y ciberseguridad. 
+                        Nuestro objetivo es fortalecer la empleabilidad y el emprendimiento en los departamentos de 
+                        <strong>Santander, Norte de Santander y Arauca</strong>.
+                    </p>
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <i class="fas fa-users"></i>
+                            <h3>Público Objetivo</h3>
+                            <p>Mayores de 18 años, colombianos, preferiblemente estratos 1-3</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-clock"></i>
+                            <h3>Duración</h3>
+                            <p>3 meses (159 horas de formación intensiva)</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-laptop"></i>
+                            <h3>Modalidad</h3>
+                            <p>Virtual sincrónica o híbrida</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-certificate"></i>
+                            <h3>Certificación</h3>
+                            <p>Certificado al finalizar el programa</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Bootcamps -->
+    <section class="section bootcamps-section" id="bootcamps">
+        <div class="container">
+            <h2 class="section-title">Bootcamps Disponibles</h2>
+            <p class="section-subtitle">Selecciona el bootcamp que más se ajuste a tus intereses y objetivos profesionales</p>
+            <div class="bootcamps-grid">
+                <!-- Bootcamp Programación -->
+                <div class="bootcamp-card fade-in">
+                    <div class="bootcamp-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Programación</h3>
+                    <p>Domina los fundamentos del desarrollo de software y construye aplicaciones web y móviles modernas.</p>
+                    <button class="btn btn-secondary" onclick="showBootcampInfo('programacion')">Más información</button>
+                </div>
+
+                <!-- Bootcamp Inteligencia Artificial -->
+                <div class="bootcamp-card fade-in">
+                    <div class="bootcamp-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Inteligencia Artificial</h3>
+                    <p>Aprende machine learning, deep learning y las tecnologías que están transformando el mundo.</p>
+                    <button class="btn btn-secondary" onclick="showBootcampInfo('ia')">Más información</button>
+                </div>
+
+                <!-- Bootcamp Análisis de Datos -->
+                <div class="bootcamp-card fade-in">
+                    <div class="bootcamp-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Análisis de Datos</h3>
+                    <p>Convierte datos en insights valiosos usando herramientas de análisis y visualización de datos.</p>
+                    <button class="btn btn-secondary" onclick="showBootcampInfo('datos')">Más información</button>
+                </div>
+
+                <!-- Bootcamp Blockchain -->
+                <div class="bootcamp-card fade-in">
+                    <div class="bootcamp-icon">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h3>Blockchain</h3>
+                    <p>Explora la tecnología blockchain y desarrolla soluciones descentralizadas e innovadoras.</p>
+                    <button class="btn btn-secondary" onclick="showBootcampInfo('blockchain')">Más información</button>
+                </div>
+
+                <!-- Bootcamp Arquitectura en la Nube -->
+                <div class="bootcamp-card fade-in">
+                    <div class="bootcamp-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Arquitectura en la Nube</h3>
+                    <p>Diseña y gestiona infraestructuras escalables en la nube con tecnologías líderes del mercado.</p>
+                    <button class="btn btn-secondary" onclick="showBootcampInfo('nube')">Más información</button>
+                </div>
+
+                <!-- Bootcamp Ciberseguridad -->
+                <div class="bootcamp-card fade-in">
+                    <div class="bootcamp-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Ciberseguridad</h3>
+                    <p>Protege sistemas y datos frente a amenazas cibernéticas con técnicas de seguridad avanzadas.</p>
+                    <button class="btn btn-secondary" onclick="showBootcampInfo('ciberseguridad')">Más información</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Información Académica -->
+    <section class="section info-section" id="informacion">
+        <div class="container">
+            <h2 class="section-title">Información Académica</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Metodología</h3>
+                    <p>Formación tipo bootcamp intensivo con enfoque práctico y proyectos reales. Aprende haciendo con metodologías ágiles y trabajo colaborativo.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-award"></i>
+                    <h3>Certificación</h3>
+                    <p>Al finalizar exitosamente el programa, recibirás un certificado oficial del MinTIC que avala tus competencias digitales adquiridas.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Habilidades Blandas</h3>
+                    <p>Desarrolla competencias transversales como trabajo en equipo, comunicación efectiva, resolución de problemas e inglés técnico.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-clipboard-check"></i>
+                    <h3>Requisitos de Inscripción</h3>
+                    <ul>
+                        <li>Ser mayor de 18 años</li>
+                        <li>Ser colombiano</li>
+                        <li>Tener acceso a internet estable</li>
+                        <li>Correo electrónico propio</li>
+                        <li>Disponibilidad para modalidad virtual sincrónica</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-star"></i>
+                    <h3>Beneficios</h3>
+                    <ul>
+                        <li>Formación 100% gratuita</li>
+                        <li>Instructores expertos de la industria</li>
+                        <li>Contenido actualizado y relevante</li>
+                        <li>Red de networking con profesionales</li>
+                        <li>Oportunidades de empleabilidad</li>
+                        <li>Apoyo en emprendimiento digital</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>Duración y Horarios</h3>
+                    <p>El programa tiene una duración de <strong>3 meses (159 horas)</strong>. Los horarios se adaptan a la disponibilidad de los participantes con sesiones sincrónicas y trabajo asíncrono complementario.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Formulario de Inscripción -->
+    <section class="section form-section" id="inscripcion">
+        <div class="container">
+            <h2 class="section-title">Formulario de Inscripción</h2>
+            <p class="section-subtitle">Completa el formulario para iniciar tu proceso de inscripción</p>
+            <form class="inscription-form" id="inscriptionForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo *</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="documento">Documento de Identidad *</label>
+                        <input type="text" id="documento" name="documento" required>
+                        <span class="error-message"></span>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico *</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono *</label>
+                        <input type="tel" id="telefono" name="telefono" required>
+                        <span class="error-message"></span>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="departamento">Departamento *</label>
+                        <select id="departamento" name="departamento" required>
+                            <option value="">Selecciona un departamento</option>
+                            <option value="santander">Santander</option>
+                            <option value="norte-santander">Norte de Santander</option>
+                            <option value="arauca">Arauca</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="ciudad">Ciudad *</label>
+                        <input type="text" id="ciudad" name="ciudad" required>
+                        <span class="error-message"></span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="bootcamp">Bootcamp de Interés *</label>
+                    <select id="bootcamp" name="bootcamp" required>
+                        <option value="">Selecciona un bootcamp</option>
+                        <option value="programacion">Programación</option>
+                        <option value="ia">Inteligencia Artificial</option>
+                        <option value="datos">Análisis de Datos</option>
+                        <option value="blockchain">Blockchain</option>
+                        <option value="nube">Arquitectura en la Nube</option>
+                        <option value="ciberseguridad">Ciberseguridad</option>
+                    </select>
+                    <span class="error-message"></span>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="terminos" name="terminos" required>
+                        <span>Acepto los términos y condiciones y la política de privacidad *</span>
+                    </label>
+                    <span class="error-message"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-large">Enviar Inscripción</button>
+            </form>
+
+            <!-- Mensaje de éxito -->
+            <div id="successMessage" class="success-message hidden">
+                <i class="fas fa-check-circle"></i>
+                <h3>¡Inscripción Exitosa!</h3>
+                <p>Gracias por tu interés en Talento Tech Oriente. Hemos recibido tu solicitud y te contactaremos pronto.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section class="section contact-section" id="contacto">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <p class="section-subtitle">Estamos aquí para ayudarte. Completa el formulario o contáctanos a través de cualquiera de estos medios</p>
+            
+            <!-- Formulario de Contacto -->
+            <div class="contact-form-container">
+                <form class="contact-form" id="contactForm" action="https://formspree.io/f/xgvpgkvo" method="POST">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contact-nombre">Nombre Completo *</label>
+                            <input type="text" id="contact-nombre" name="nombre" required>
+                            <span class="error-message"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Correo Electrónico *</label>
+                            <input type="email" id="contact-email" name="email" required>
+                            <span class="error-message"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-asunto">Asunto *</label>
+                        <input type="text" id="contact-asunto" name="asunto" required>
+                        <span class="error-message"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-mensaje">Mensaje *</label>
+                        <textarea id="contact-mensaje" name="mensaje" rows="6" required></textarea>
+                        <span class="error-message"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large">Enviar Mensaje</button>
+                </form>
+
+                <!-- Mensaje de éxito -->
+                <div id="contactSuccessMessage" class="success-message hidden">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>¡Mensaje Enviado!</h3>
+                    <p>Gracias por contactarnos. Te responderemos pronto.</p>
+                </div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Teléfonos</h3>
+                    <p><strong>Línea Nacional:</strong></p>
+                    <p><a href="tel:+576013443460">+57 (601) 344 34 60</a></p>
+                    <p><strong>Línea Gratuita:</strong></p>
+                    <p><a href="tel:018000914014">01 8000 914014</a></p>
+                    <p class="contact-hours">Lunes a Viernes: 8:00 AM - 6:00 PM</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p><strong>Correo General:</strong></p>
+                    <p><a href="mailto:contacto@talentotechoriente.com">contacto@talentotechoriente.com</a></p>
+                    <p><strong>Inscripciones:</strong></p>
+                    <p><a href="mailto:inscripciones@talentotechoriente.com">inscripciones@talentotechoriente.com</a></p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-globe"></i>
+                    <h3>Sitio Web</h3>
+                    <p><a href="https://www.talentotechoriente.com/" target="_blank" rel="noopener noreferrer">www.talentotechoriente.com</a></p>
+                    <p><strong>MinTIC:</strong></p>
+                    <p><a href="https://www.mintic.gov.co" target="_blank" rel="noopener noreferrer">www.mintic.gov.co</a></p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Ubicación</h3>
+                    <p><strong>Región de Cobertura:</strong></p>
+                    <p>Santander, Norte de Santander y Arauca</p>
+                    <p><strong>Oficina Principal:</strong></p>
+                    <p>Bucaramanga, Santander</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Horarios de Atención</h3>
+                    <p><strong>Lunes a Viernes:</strong></p>
+                    <p>8:00 AM - 6:00 PM</p>
+                    <p><strong>Sábados:</strong></p>
+                    <p>9:00 AM - 1:00 PM</p>
+                    <p><strong>Domingos:</strong> Cerrado</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-info-circle"></i>
+                    <h3>Información Adicional</h3>
+                    <p><strong>Programa del MinTIC</strong></p>
+                    <p>Ministerio de Tecnologías de la Información y las Comunicaciones</p>
+                    <p><strong>Gobierno de Colombia</strong></p>
+                </div>
+            </div>
+            <div class="social-media">
+                <h3>Síguenos en nuestras redes sociales</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-icon" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Talento Tech Oriente</h4>
+                    <p>Programa del Ministerio de Tecnologías de la Información y las Comunicaciones - MinTIC Colombia</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces</h4>
+                    <ul class="footer-links">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#bootcamps">Bootcamps</a></li>
+                        <li><a href="#informacion">Información Académica</a></li>
+                        <li><a href="#inscripcion">Inscripción</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="alert('Política de privacidad - En construcción'); return false;">Política de Privacidad</a></li>
+                        <li><a href="#" onclick="alert('Términos y condiciones - En construcción'); return false;">Términos y Condiciones</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Talento Tech Oriente — Programa del MinTIC Colombia. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Volver Arriba -->
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+    
+    <!-- Chatbase Chatbot -->
+    <script>
+        (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="A5hnb46his3fnGF71stES";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+    </script>
+
+    <!-- Vapi Voice Assistant Widget -->
+    <vapi-widget
+        public-key="842a507e-3ba5-4256-9884-cce0bdf7c8ba"
+        assistant-id="3dd88ed0-6b34-4fd1-a9e5-9320c81b4de5"
+        mode="voice"
+        theme="dark"
+        base-bg-color="#000000"
+        accent-color="#14B8A6"
+        cta-button-color="#000000"
+        cta-button-text-color="#ffffff"
+        border-radius="large"
+        size="full"
+        position="bottom-right"
+        title="asistente tech"
+        start-button-text="Start"
+        end-button-text="End Call"
+        chat-first-message="Hey, How can I help you today?"
+        chat-placeholder="Type your message..."
+        voice-show-transcript="true"
+        consent-required="true"
+        consent-title="Terms and conditions"
+        consent-content="By clicking "Agree," and each time I interact with this AI agent, I consent to the recording, storage, and sharing of my communications with third-party service providers, and as otherwise described in our Terms of Service."
+        consent-storage-key="vapi_widget_consent"
+    ></vapi-widget>
+    <script src="https://unpkg.com/@vapi-ai/client-sdk-react/dist/embed/widget.umd.js" async type="text/javascript"></script>
+</body>
+</html>
